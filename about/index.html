@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#12352f">
+<title>About the Campus Connect Control demo</title>
+<link rel="icon" href="../icon.svg">
+<link rel="stylesheet" href="../demo/boot.css">
+<style>
+  body { margin: 0; font: 17px/1.6 system-ui, "Segoe UI", sans-serif; color: #1c2b27; background: #f4f6f3; }
+  header { background: #12352f; color: #fff; padding: 46px 20px 40px; }
+  header .in, main { max-width: 900px; margin: 0 auto; }
+  header img { vertical-align: middle; margin-right: 12px; }
+  header h1 { display: inline; font-size: 1.9rem; vertical-align: middle; }
+  header p { font-size: 1.12rem; color: #cfe5db; max-width: 680px; }
+  .cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
+  .cta a { display: inline-block; padding: 11px 20px; border-radius: 10px; font-weight: 650; text-decoration: none; }
+  .cta .main { background: #f2b84b; color: #2b1d00; } .cta .alt { border: 1px solid #6f9d90; color: #fff; }
+  main { padding: 26px 20px 60px; }
+  section { background: #fff; border-radius: 14px; padding: 22px 26px; margin: 18px 0; box-shadow: 0 2px 10px rgba(18, 53, 47, .06); }
+  h2 { font-size: 1.25rem; margin: 0 0 10px; color: #12352f; }
+  ul { padding-left: 1.2em; margin: 8px 0; } li { margin: 4px 0; }
+  table { border-collapse: collapse; width: 100%; font-size: .95rem; } th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid #e3ebe6; vertical-align: top; }
+  code { background: #f0f4f1; padding: 1px 6px; border-radius: 5px; }
+  .two { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); } .two section { margin: 0; }
+  .off { color: #7a4b00; }
+</style>
+</head>
+<body class="ccd-has-foot">
+<header><div class="in">
+  <img src="../icon.svg" width="48" height="48" alt=""><h1>Campus Connect Control</h1>
+  <p>The one place that looks after every institution's Campus Connect: what each one has bought and switched on, where each copy runs and how healthy it is, updates, backups, prices, orders and messages.</p>
+  <div class="cta"><a class="main" href="../">Open the console</a><a class="alt" href="../portal/">Open the customer portal</a></div>
+</div></header>
+<main>
+  <section>
+    <h2>What this demo is</h2>
+    <p>The real Control, running entirely inside your browser. Its server and database start in the page itself, so there is no server behind this site. The institutions are a mix of the published Campus Connect demos and invented sample customers; every figure, check-in, order and message is sample data. What you change stays in this browser only, and <b>Reset demo data</b> in the footer puts the sample data back.</p>
+  </section>
+  <section>
+    <h2>Demo sign-ins</h2>
+    <p>These are fake and exist only in this browser. The password for all of them is <code>control demo 2026</code>.</p>
+    <table>
+      <tr><th>Where</th><th>Login</th><th>What it can do</th></tr>
+      <tr><td>Console</td><td><code>owner</code></td><td>Everything, including Control users, payment methods and e-mail settings.</td></tr>
+      <tr><td>Console</td><td><code>operator</code></td><td>Institutions, their types and modules, copies, releases and rollouts, backups.</td></tr>
+      <tr><td>Customer portal</td><td><code>meera.iyer@greenfield.example</code></td><td>A sample customer with a paid order. You can also make your own account.</td></tr>
+    </table>
+  </section>
+  <div class="two">
+    <section>
+      <h2>Things to try</h2>
+      <ul>
+        <li>The overview: institutions by type, the health of every copy, orders waiting.</li>
+        <li>An institution: its type, plan and modules, branding, files, health charts and messages.</li>
+        <li>Releases: send 0.2.0 to the stable channel and watch the rollout queue up.</li>
+        <li>Orders: confirm Shivalik's bank transfer (a test payment).</li>
+        <li>The portal: price a plan, make an account, order and pay at the pretend checkout.</li>
+        <li>The audit log: every action above is recorded.</li>
+      </ul>
+    </section>
+    <section>
+      <h2 class="off">Turned off in the demo</h2>
+      <p>These need a real network or a real computer, so they are shown but disabled, marked <i>Not available in the online demo</i>:</p>
+      <ul>
+        <li>Starting, stopping or restarting a hosted copy, and its log.</li>
+        <li>Real e-mail, SMS and WhatsApp: messages go to the log (outbox) only.</li>
+        <li>Enrolling a remote Campus Connect: enrolment codes, keys, remote restarts and backups, super administrators.</li>
+        <li>Card gateways. Payments are test payments only; no money moves.</li>
+        <li>Making a release bundle, and checking a live address.</li>
+      </ul>
+    </section>
+  </div>
+</main>
+<div class="ccd-foot"><span class="ccd-badge">Demo</span><span>Unofficial demo with sample data.</span><nav><a href="./">About this demo</a><a href="../">Console</a><a href="../portal/">Customer portal</a></nav></div>
+</body>
+</html>

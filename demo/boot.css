@@ -1,0 +1,21 @@
+/* The demo's start-up screen, badge and footer. */
+.ccd-cover { position: fixed; inset: 0; z-index: 2147483000; display: grid; place-items: center; background: #f4f6f3; transition: opacity .5s; font-family: system-ui, "Segoe UI", sans-serif; }
+.ccd-cover.ccd-done { opacity: 0; pointer-events: none; }
+.ccd-card { max-width: 440px; margin: 20px; padding: 30px 28px; background: #fff; border-radius: 16px; box-shadow: 0 10px 40px rgba(18, 53, 47, .15); text-align: center; color: #12352f; }
+.ccd-card h1 { font-size: 1.3rem; margin: 12px 0 6px; }
+.ccd-stage { font-weight: 600; margin: 8px 0 14px; }
+.ccd-bar { height: 6px; border-radius: 99px; background: #e3ebe6; overflow: hidden; }
+.ccd-bar i { display: block; height: 100%; width: 40%; border-radius: 99px; background: #1d6b55; animation: ccd-slide 1.2s ease-in-out infinite; }
+.ccd-failed .ccd-bar { display: none; } .ccd-failed .ccd-stage { color: #a12a2a; }
+.ccd-small { font-size: .85rem; color: #4b5d57; margin-top: 16px; line-height: 1.45; }
+@keyframes ccd-slide { 0% { transform: translateX(-100%); } 100% { transform: translateX(250%); } }
+
+body.ccd-has-foot { padding-bottom: 44px; }
+.ccd-foot { position: fixed; left: 0; right: 0; bottom: 0; z-index: 2147482000; display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; padding: 7px 14px;
+  background: #12352f; color: #e8f1ec; font: 500 13px/1.3 system-ui, "Segoe UI", sans-serif; box-shadow: 0 -2px 12px rgba(0, 0, 0, .12); }
+.ccd-badge { background: #f2b84b; color: #2b1d00; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; font-size: 11.5px; padding: 3px 9px; border-radius: 99px; }
+.ccd-foot nav { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-left: auto; align-items: center; }
+.ccd-foot a { color: #bfe3d2; } .ccd-foot a:hover { color: #fff; }
+.ccd-foot button { font: inherit; color: #bfe3d2; background: none; border: 1px solid #3f6b5f; border-radius: 6px; padding: 2px 8px; cursor: pointer; }
+.ccd-foot button:hover { color: #fff; border-color: #bfe3d2; }
+@media (max-width: 640px) { .ccd-foot nav { margin-left: 0; } body.ccd-has-foot { padding-bottom: 70px; } }
